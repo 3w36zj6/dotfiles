@@ -49,6 +49,7 @@ export HISTSIZE=1000000              # The maximum number of events to save in t
 export SAVEHIST=$HISTSIZE            # The maximum number of events to save in the history file.
 
 setopt CORRECT # Correct commands.
+setopt INTERACTIVE_COMMENTS # Allow comments in interactive shells.
 
 # VS Code terminal overrides GIT_PAGER to "cat".
 if [[ -o interactive ]]; then
