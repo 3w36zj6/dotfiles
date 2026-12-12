@@ -20,7 +20,7 @@ zoxide = "0.9.9"
 xh = "0.24.1"
 fzf = "0.62.0"
 pinact = "3.1.1"
-carapace = "1.6.3"
+carapace = "1.8.6"
 starship = "1.27.0"
 "sheldon" = { version = "0.8.5", postinstall = "sheldon lock" }
 fnox = { version = "1.52.0", workflow = "release.yml" }
