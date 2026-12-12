@@ -39,7 +39,7 @@ just = "1.50.0"
 ghq = "1.10.1"
 apm = { version = "0.29.0", postinstall = "apm install --global --frozen" }
 herdr = "0.9.5"
-agent-browser = "0.38.1"
+agent-browser = "0.45.0"
 jq = "1.8.2"
 jj = "0.45.1"
 opencode = { version = "2.5.1", allow_builds = ["@opencode/cli"] }
