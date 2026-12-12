@@ -11,7 +11,7 @@ min_version = "2026.8.15"
 # https://github.com/jdx/mise/blob/main/registry.toml
 
 lsd = "1.1.5"
-bat = "0.25.0"
+bat = "0.27.0"
 delta = "0.23.0"
 ripgrep = "16.0.0"
 fd = "10.2.0"
