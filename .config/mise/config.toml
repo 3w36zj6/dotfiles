@@ -41,7 +41,7 @@ herdr = "0.9.5"
 agent-browser = "0.45.0"
 jq = "1.8.2"
 jj = "0.45.1"
-opencode = { version = "2.5.1", allow_builds = ["@opencode/cli"] }
+opencode = "2.6.3"
 
 [settings]
 activate_aggressive = true
